@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "garblegoop"
+version = "1.0.0"
+description = "A text garbling Swiss army knife. Feed it words, get back chaos."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "rich>=13.0",
+]
+
+[project.scripts]
+garblegoop = "garblegoop.__main__:main"
+gg = "garblegoop.__main__:main"

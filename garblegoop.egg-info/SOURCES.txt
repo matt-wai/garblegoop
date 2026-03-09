@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+garblegoop/__init__.py
+garblegoop/__main__.py
+garblegoop/cli.py
+garblegoop/modes.py
+garblegoop.egg-info/PKG-INFO
+garblegoop.egg-info/SOURCES.txt
+garblegoop.egg-info/dependency_links.txt
+garblegoop.egg-info/entry_points.txt
+garblegoop.egg-info/requires.txt
+garblegoop.egg-info/top_level.txt

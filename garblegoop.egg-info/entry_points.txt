@@ -1,0 +1,3 @@
+[console_scripts]
+garblegoop = garblegoop.__main__:main
+gg = garblegoop.__main__:main
